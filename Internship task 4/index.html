@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wanderlust — Travel & Adventure</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">WANDERLUST</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#destinations" class="nav-link" data-section="destinations">Destinations</a></li>
+      <li><a href="#notes" class="nav-link" data-section="notes">Travel Notes</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">✦ Explore The World</div>
+      <h1 class="hero-title">
+        <span class="line1">ADVENTURE</span>
+        <span class="line2"><em>Awaits</em></span>
+        <span class="line3">YOU</span>
+      </h1>
+      <p class="hero-sub">Discover breathtaking destinations, hidden gems, and unforgettable journeys curated for the modern explorer.</p>
+      <div class="hero-cta">
+        <a href="#destinations" class="btn-primary">Explore Destinations</a>
+        <a href="#about" class="btn-ghost">Our Story ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Destinations</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">8K+</span><span class="stat-label">Travelers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">15yr</span><span class="stat-label">Experience</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">scroll<span class="scroll-line"></span></div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section">
+    <div class="section-inner">
+      <div class="about-left reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-card card1">
+            <div class="img-placeholder" style="background: linear-gradient(135deg,#1a472a,#2d6a4f);">
+              <span>🏔️</span><p>Mountain Trails</p>
+            </div>
+          </div>
+          <div class="about-img-card card2">
+            <div class="img-placeholder" style="background: linear-gradient(135deg,#0f3460,#1a6985);">
+              <span>🌊</span><p>Ocean Depths</p>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">15+</span>
+            <span class="badge-text">Years of Adventure</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right reveal">
+        <div class="section-tag">✦ Our Story</div>
+        <h2 class="section-title">We Live For<br><em>The Journey</em></h2>
+        <p class="about-text">Born from a passion for exploration, Wanderlust has been connecting adventurers with the world's most spectacular destinations since 2009. We believe every journey changes you.</p>
+        <p class="about-text">Our team of seasoned explorers handpick every destination, curating experiences that go beyond the tourist trail — into the heart of each culture, landscape, and story.</p>
+        <div class="about-features">
+          <div class="feat-item"><span class="feat-icon">🗺️</span><div><strong>Curated Routes</strong><p>Expertly planned itineraries</p></div></div>
+          <div class="feat-item"><span class="feat-icon">🛡️</span><div><strong>Safe Travel</strong><p>24/7 support worldwide</p></div></div>
+          <div class="feat-item"><span class="feat-icon">🌱</span><div><strong>Eco Friendly</strong><p>Sustainable adventures</p></div></div>
+        </div>
+        <a href="#destinations" class="btn-primary">Discover More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATIONS SECTION (Product Listing with Filter & Sort) ===== -->
+  <section id="destinations" class="section destinations-section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag">✦ Explore</div>
+        <h2 class="section-title">Top <em>Destinations</em></h2>
+        <p class="section-sub">Filter and discover your perfect adventure</p>
+      </div>
+
+      <!-- Filter & Sort Controls -->
+      <div class="controls-bar reveal">
+        <div class="filter-group">
+          <span class="control-label">Category:</span>
+          <div class="filter-pills" id="filterPills">
+            <button class="pill active" data-filter="all">All</button>
+            <button class="pill" data-filter="mountain">Mountain</button>
+            <button class="pill" data-filter="beach">Beach</button>
+            <button class="pill" data-filter="city">City</button>
+            <button class="pill" data-filter="jungle">Jungle</button>
+          </div>
+        </div>
+        <div class="sort-group">
+          <span class="control-label">Sort:</span>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">Featured</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div class="price-filter">
+          <span class="control-label">Max Price: <span id="priceVal">$5000</span></span>
+          <input type="range" id="priceRange" min="500" max="5000" step="100" value="5000" class="price-slider"/>
+        </div>
+      </div>
+
+      <!-- Destination Cards Grid -->
+      <div class="destinations-grid" id="destinationsGrid">
+        <!-- Injected by JS -->
+      </div>
+      <div class="no-results hidden" id="noResults">No destinations match your filters. Try adjusting them! 🌍</div>
+    </div>
+  </section>
+
+  <!-- ===== TRAVEL NOTES SECTION (LocalStorage App) ===== -->
+  <section id="notes" class="section notes-section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag">✦ Your Journal</div>
+        <h2 class="section-title">Travel <em>Notes</em></h2>
+        <p class="section-sub">Capture your adventures — saved locally, always yours</p>
+      </div>
+      <div class="notes-layout">
+        <div class="notes-form-wrap reveal">
+          <div class="notes-form-card">
+            <h3>Add New Note</h3>
+            <div class="form-group">
+              <label>Destination</label>
+              <input type="text" id="noteTitle" placeholder="e.g. Bali, Indonesia" class="form-input"/>
+            </div>
+            <div class="form-group">
+              <label>Category</label>
+              <select id="noteCategory" class="form-input">
+                <option value="📸 Memory">📸 Memory</option>
+                <option value="🗺️ Tip">🗺️ Tip</option>
+                <option value="🍜 Food">🍜 Food</option>
+                <option value="🏨 Stay">🏨 Stay</option>
+                <option value="⚠️ Warning">⚠️ Warning</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your Note</label>
+              <textarea id="noteContent" placeholder="Write your travel experience, tips, or memories..." class="form-textarea"></textarea>
+            </div>
+            <div class="form-group">
+              <label>Rating</label>
+              <div class="star-rating" id="starRating">
+                <span class="star" data-val="1">★</span>
+                <span class="star" data-val="2">★</span>
+                <span class="star" data-val="3">★</span>
+                <span class="star" data-val="4">★</span>
+                <span class="star" data-val="5">★</span>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn-primary" id="saveNote">Save Note</button>
+              <button class="btn-ghost" id="clearForm">Clear</button>
+            </div>
+            <div class="note-feedback hidden" id="noteFeedback">✓ Note saved!</div>
+          </div>
+        </div>
+        <div class="notes-list-wrap reveal">
+          <div class="notes-header-row">
+            <h3>Your Notes <span class="notes-count" id="notesCount">0</span></h3>
+            <input type="text" id="notesSearch" placeholder="Search notes..." class="notes-search"/>
+          </div>
+          <div class="notes-list" id="notesList">
+            <div class="empty-notes" id="emptyNotes">
+              <span>📓</span>
+              <p>No notes yet. Start documenting your adventures!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag">✦ Get In Touch</div>
+        <h2 class="section-title">Plan Your <em>Journey</em></h2>
+        <p class="section-sub">Let's craft your perfect adventure together</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <div><strong>Headquarters</strong><p>Mumbai, Maharashtra, India</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">📧</span>
+              <div><strong>Email</strong><p>hello@travelwith.safina</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">📞</span>
+              <div><strong>Phone</strong><p>+91 98765 43210</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">🕐</span>
+              <div><strong>Working Hours</strong><p>Mon–Sat, 9AM – 7PM IST</p></div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" class="social-btn" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+            <a href="https://www.linkedin.com/in/safina-khan-561322328/" class="social-btn" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+            <a href="https://www.youtube.com/" class="social-btn" target="_blank" rel="noopener noreferrer">▶️ YouTube</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <div class="contact-form-card">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="cName" placeholder="Your name" class="form-input"/>
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="cEmail" placeholder="you@email.com" class="form-input"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Destination Interest</label>
+              <input type="text" id="cDest" placeholder="Where do you want to go?" class="form-input"/>
+            </div>
+            <div class="form-group">
+              <label>Travel Dates</label>
+              <input type="text" id="cDates" placeholder="e.g. July 2026" class="form-input"/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea id="cMessage" placeholder="Tell us about your dream trip..." class="form-textarea"></textarea>
+            </div>
+            <button class="btn-primary full-width" id="contactSubmit">Send Message ✈️</button>
+            <div class="contact-feedback hidden" id="contactFeedback">✓ Message sent! We'll be in touch soon.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">WANDERLUST</div>
+      <p class="footer-tagline">Every journey begins with a single step.</p>
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Wanderlust Travel. Crafted with ❤️ for explorers.</p>
+      <h4>TRAVEL WITH SAFINA</h4>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
